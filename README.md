@@ -1,28 +1,26 @@
 # Hi, I'm Sree Satya Jayanth Gudapati
 
-I study Computer Science at UC Santa Cruz (Class of 2028). I work on machine learning, mechanistic interpretability and LLM tools.
+I study Computer Science at UC Santa Cruz, class of 2028. I want to know how models work inside, and I build tools that use them.
 
 ### Research
-At the AIEA Lab, I added XOR and XNOR operators to [compositional explanations of neurons](https://github.com/Sree-Gudapati/Compositional-Explanations-Expanded). I'm also [testing whether LLMs can write those explanations](https://github.com/Sree-Gudapati/beyond-algorithms-llms-CoEx).
+* **AIEA Lab.** I study what individual neurons respond to in a model that compares sentences. I added XOR and XNOR to [compositional explanations](https://github.com/Sree-Gudapati/Compositional-Explanations-Expanded), and I'm [testing whether LLMs can write those explanations](https://github.com/Sree-Gudapati/beyond-algorithms-llms-CoEx).
+* **SlugBotics AI Lab, 2024 to 2026.** I compared vision-language models at detecting hazards for self-driving cars. I also built test scenarios in the CARLA simulator.
 
-### Projects
-* [Research RAG Pipeline](https://github.com/Sree-Gudapati/Research_RAG_Pipeline). Answers questions about arXiv papers, including their equations and figures. It routes each question and breaks it into smaller ones. *LangChain, ChromaDB, Ollama, Gemini*
-* [Resume Builder](https://github.com/Sree-Gudapati/auto_applier). Paste a job listing and get a one-page resume built from bullets you wrote. It runs locally. *Python, LaTeX*
-* [Gauge](https://github.com/Sree-Gudapati/agent-limit-tracker). A macOS menu bar app that shows your remaining Claude Code and Antigravity quota and alerts you when it runs low. *Swift*
-* [Personalized Fitness Assistant](https://github.com/Sree-Gudapati/Personalized-Fitness-Assistant). Logs workouts and suggests recipes from your ingredients and profile. *React, TypeScript, AWS Amplify, Bedrock*
-* [Gemini Harness](https://github.com/Sree-Gudapati/Gemini_Harness). An agent loop I built from scratch. It calls tools, stores chat history and falls back to Ollama when the Gemini API fails. *Python*
+### Things I've built
+* [Research RAG Pipeline](https://github.com/Sree-Gudapati/Research_RAG_Pipeline). It answers questions about arXiv papers, including their equations and figures.
+* [Resume Builder](https://github.com/Sree-Gudapati/auto_applier). You paste a job listing, and it builds a one-page resume from bullets you wrote.
+* [Gauge](https://github.com/Sree-Gudapati/agent-limit-tracker). It shows your remaining Claude Code and Antigravity quota in the macOS menu bar.
+* [Personalized Fitness Assistant](https://github.com/Sree-Gudapati/Personalized-Fitness-Assistant). It logs workouts and suggests recipes for the ingredients you have.
+* [Gemini Harness](https://github.com/Sree-Gudapati/Gemini_Harness). An agent that can call tools. I wrote its loop from scratch.
+* [LeetBattle](https://github.com/tyler-ham05/leetbattle). My team and I are building 3v3 LeetCode battles.
 
-### Team work
-* [LeetBattle](https://github.com/tyler-ham05/leetbattle). 3v3 LeetCode battles. I've worked on lobby hosting and question ban voting. *TypeScript*
+### Working on now
+* **Everything Tracker.** A macOS and iPhone app that puts your calendars and Canvas deadlines in one place.
+* **LLM Delegator.** It picks a model for each prompt based on what you're asking and how hard it is.
+* **Agent Harness.** A main LLM hands coding tasks to cheaper local models.
+* **[Sensor Context Encoders](https://github.com/Sree-Gudapati/Sensor-Context-Encoder-Challenge).** I'm feeding smartphone sensor data into a frozen LLM so it can recognize activities.
 
-### In progress
-* Everything Tracker. A macOS and iPhone dashboard for calendar events and Canvas deadlines. *Swift, SwiftUI*
-* LLM Delegator. Picks a model for each prompt based on its intent and complexity.
-* Agent Harness. A parent LLM hands coding tasks to cheaper local models to cut API costs.
-* [Sensor Context Encoders](https://github.com/Sree-Gudapati/Sensor-Context-Encoder-Challenge). Maps smartphone sensor data into a frozen LLM's embedding space to recognize activities. So far I have a 1D-CNN baseline.
-
-### Tech stack
-* **Languages:** Python, TypeScript, Swift, C/C++, Haskell, SQL, GraphQL
-* **AI and data:** PyTorch, Hugging Face, scikit-learn, LangChain, ChromaDB, Ollama, multimodal RAG, vision-language models, model interpretability
-* **Cloud and infrastructure:** AWS (Amplify, AppSync, Lambda, Bedrock, Cognito), Docker, Kubernetes, self-hosted servers
-* **Systems:** Linux, macOS, Windows
+### Tools I use
+* **Languages:** Python, TypeScript, Java, Swift, C/C++, Haskell, SQL, GraphQL
+* **AI:** PyTorch, Hugging Face, scikit-learn, LangChain, ChromaDB, Ollama
+* **Cloud:** AWS, Docker, Kubernetes and a self-hosted iMac server
