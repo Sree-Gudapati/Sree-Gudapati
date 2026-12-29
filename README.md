@@ -1,17 +1,28 @@
-# Hi there, I'm Sree Satya Jayanth Gudapati 👋
+# Hi, I'm Sree Satya Jayanth Gudapati
 
-I am a Computer Science student at **UC Santa Cruz** (Class of 2027/2028), passionate about machine learning, mechanistic interpretability, and building cloud infrastructure. 
+I study Computer Science at UC Santa Cruz (Class of 2028). I work on machine learning, mechanistic interpretability and LLM tools.
 
+### Research
+At the AIEA Lab, I added XOR and XNOR operators to [compositional explanations of neurons](https://github.com/Sree-Gudapati/Compositional-Explanations-Expanded). I'm also [testing whether LLMs can write those explanations](https://github.com/Sree-Gudapati/beyond-algorithms-llms-CoEx).
 
-### 🔭 What I'm Working On
-*   **AI Research:** Investigating propositional logic operators and mechanistic interpretability at the **UCSC Neuron Explanations Lab**.
-*   **RAG Architectures:** Developing a localized RAG research tool utilizing LangChain, ChromaDB, and tree-sitter for structural mapping.
-*   **LLM Orchestration:** Building an LLM-Delegator to dynamically route prompts across different provider APIs based on intent and complexity.
-*   **Personal Agent Harness** Building a harness where a parent LLM orchestrates cheap local mini-agents for coding tasks to minimize API token costs. 
-*   **Sensor Context Encoders:** Building a 1D-CNN pipeline to map raw smartphone sensor data directly into the continuous embedding space of a frozen LLM for activity recognition.
+### Projects
+* [Research RAG Pipeline](https://github.com/Sree-Gudapati/Research_RAG_Pipeline). Answers questions about arXiv papers, including their equations and figures. It routes each question and breaks it into smaller ones. *LangChain, ChromaDB, Ollama, Gemini*
+* [Resume Builder](https://github.com/Sree-Gudapati/auto_applier). Paste a job listing and get a one-page resume built from bullets you wrote. It runs locally. *Python, LaTeX*
+* [Gauge](https://github.com/Sree-Gudapati/agent-limit-tracker). A macOS menu bar app that shows your remaining Claude Code and Antigravity quota and alerts you when it runs low. *Swift*
+* [Personalized Fitness Assistant](https://github.com/Sree-Gudapati/Personalized-Fitness-Assistant). Logs workouts and suggests recipes from your ingredients and profile. *React, TypeScript, AWS Amplify, Bedrock*
+* [Gemini Harness](https://github.com/Sree-Gudapati/Gemini_Harness). An agent loop I built from scratch. It calls tools, stores chat history and falls back to Ollama when the Gemini API fails. *Python*
 
-  ### 💻 Tech Stack
-*   **Languages:** Python, TypeScript, C/C++, Haskell, GraphQL/MySQL
-*   **AI & Data:** PyTorch, Hugging Face, Scikit-Learn, LangChain, Multimodal RAG, Ollama, Vision-Language Models (VLMs), Model Interpretability, Prompt Engineering, Pandas
-*   **Cloud & Infrastructure:** AWS (Amplify, AppSync), Docker, Kubernetes, Self-hosted servers (iMac)
-*   **Systems & OS:** Linux, MacOS, Windows
+### Team work
+* [LeetBattle](https://github.com/tyler-ham05/leetbattle). 3v3 LeetCode battles. I've worked on lobby hosting and question ban voting. *TypeScript*
+
+### In progress
+* Everything Tracker. A macOS and iPhone dashboard for calendar events and Canvas deadlines. *Swift, SwiftUI*
+* LLM Delegator. Picks a model for each prompt based on its intent and complexity.
+* Agent Harness. A parent LLM hands coding tasks to cheaper local models to cut API costs.
+* [Sensor Context Encoders](https://github.com/Sree-Gudapati/Sensor-Context-Encoder-Challenge). Maps smartphone sensor data into a frozen LLM's embedding space to recognize activities. So far I have a 1D-CNN baseline.
+
+### Tech stack
+* **Languages:** Python, TypeScript, Swift, C/C++, Haskell, SQL, GraphQL
+* **AI and data:** PyTorch, Hugging Face, scikit-learn, LangChain, ChromaDB, Ollama, multimodal RAG, vision-language models, model interpretability
+* **Cloud and infrastructure:** AWS (Amplify, AppSync, Lambda, Bedrock, Cognito), Docker, Kubernetes, self-hosted servers
+* **Systems:** Linux, macOS, Windows
